@@ -10,4 +10,4 @@ Once you have trained a network you can use the methods save and load to avoid h
 
 One important thing to note is the format of training/test data. This must be a python list of tuples with training examples. The first element of the tuple is the example input and the second is the corresponding output, both in the form of a vertical numpy array (ndarray with shape (n, 1)).
 
-If you have any questions don't hesitate to send me an e-mail or open an issue. Good luck!
+If you have any questions don't hesitate to open an issue. Good luck!
